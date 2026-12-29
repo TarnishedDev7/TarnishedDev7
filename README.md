@@ -7,7 +7,7 @@ I'm Sandip, a developer in Nepal. I build apps, games and tools, and I work with
 | Area | |
 |:--|:--|
 | **App development** | Web apps from interface to backend |
-| **Blockchain** | Blockchain development |
+| **Blockchain** | Solidity contracts for stablecoins and staking, tested with Foundry |
 | **Security research** | Finding weak points and learning how to fix them |
 | **Games** | 3D in the browser |
 
@@ -15,6 +15,12 @@ I'm Sandip, a developer in Nepal. I build apps, games and tools, and I work with
 
 **[Kuhiro](https://github.com/TarnishedDev7/kuhiro)** · JavaScript, Three.js  
 A survival horror game that runs in the browser, set in a foggy village in the Khumbu valley.
+
+**[PegVault](https://github.com/TarnishedDev7/pegvault)** · Solidity, Foundry  
+An overcollateralized stablecoin protocol backed by WETH and WBTC, with Chainlink prices and liquidations.
+
+**[Contrafi](https://github.com/TarnishedDev7/contrafi)** · Solidity, Foundry  
+An ETH staking protocol that rewards longer lock periods.
 
 **[Lesson to slide deck](https://github.com/TarnishedDev7/videogen)** · Python  
 A pipeline that turns a textbook PDF into lesson notes and ready-to-use PowerPoint decks.
@@ -24,6 +30,6 @@ A content workspace with a searchable knowledge base, post analytics and draftin
 
 ### Tools
 
-`JavaScript` `TypeScript` `Python` `React` `Node.js` `Express` `Firebase` `Three.js`
+`Solidity` `Foundry` `JavaScript` `TypeScript` `Python` `React` `Node.js` `Express` `Firebase` `Three.js`
 
 <sub>Some of my work is private. More will appear here as I publish it.</sub>
