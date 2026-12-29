@@ -17,7 +17,7 @@ I'm Sandip, a developer in Nepal. I build apps and AI-assisted tools, and I work
 **[Kuhiro](https://github.com/TarnishedDev7/kuhiro)** · JavaScript, Three.js  
 A survival horror game that runs in the browser, set in a foggy village in the Khumbu valley.
 
-**Lesson to slide deck** · Python  
+**[Lesson to slide deck](https://github.com/TarnishedDev7/videogen)** · Python  
 A pipeline that turns a textbook PDF into lesson notes and ready-to-use PowerPoint decks.
 
 **[Content Machine](https://github.com/TarnishedDev7/content-machine)** · Python, Claude Code  
