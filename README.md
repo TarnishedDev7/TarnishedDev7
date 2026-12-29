@@ -1,13 +1,12 @@
 <img src="assets/banner.svg" width="100%" alt="Sandip Ghimire. Apps, blockchain, security research. Building from Nepal.">
 
-I'm Sandip, a developer in Nepal. I build apps and AI-assisted tools, and I work with Claude and blockchain. I'm also interested in how systems break, which is where the security research comes in.
+I'm Sandip, a developer in Nepal. I build apps, games and tools, and I work with blockchain. I'm also interested in how systems break, which is where the security research comes in.
 
 ### What I work on
 
 | Area | |
 |:--|:--|
 | **App development** | Web apps from interface to backend |
-| **AI with Claude** | Tools and workflows built around Claude |
 | **Blockchain** | Blockchain development |
 | **Security research** | Finding weak points and learning how to fix them |
 | **Games** | 3D in the browser |
@@ -20,11 +19,11 @@ A survival horror game that runs in the browser, set in a foggy village in the K
 **[Lesson to slide deck](https://github.com/TarnishedDev7/videogen)** · Python  
 A pipeline that turns a textbook PDF into lesson notes and ready-to-use PowerPoint decks.
 
-**[Content Machine](https://github.com/TarnishedDev7/content-machine)** · Python, Claude Code  
+**[Content Machine](https://github.com/TarnishedDev7/content-machine)** · Python  
 A content workspace with a searchable knowledge base, post analytics and drafting.
 
 ### Tools
 
-`JavaScript` `TypeScript` `Python` `React` `Node.js` `Express` `Firebase` `Three.js` `Claude`
+`JavaScript` `TypeScript` `Python` `React` `Node.js` `Express` `Firebase` `Three.js`
 
 <sub>Some of my work is private. More will appear here as I publish it.</sub>
